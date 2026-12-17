@@ -2,7 +2,7 @@
 
 # Hi, I'm Muna Sahu
 
-**Data Analyst & Data Scientist · WordPress Developer · Office & Operations Executive**
+**Data Analyst & Data Scientist · WordPress & Web Developer · Office & Operations Executive**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -15,11 +15,13 @@
 
 ---
 
-### WordPress Web Development Showcase
+### WordPress & Web Development Showcase
 
-| Live Website | Domain | Role & Scope | Tech Stack |
+| Live Website | Industry / Domain | Role & Scope | Tech Stack |
 | :--- | :--- | :--- | :--- |
 | **[Shree Bajrangdas Bapa Arogyadham](https://www.sbbad.com/)** | Multi-speciality Hospital (Bhavnagar) | **WordPress Developer** — Full website design & build *(development only)* | WordPress, Elementor |
+| **[Cosmolingua](https://www.cosmolingua.in/)** | Foreign Language Institute (India) | **WordPress Developer** — Full website design & build *(development only)* | WordPress, Elementor |
+| **[Oxford Lab Fine Chem LLP](https://www.oxfordlabfinechem.com/)** | Laboratory Chemicals Manufacturer | **Web Developer** — Corporate product & brand website *(development only)* | Web Development |
 
 ---
 
@@ -35,10 +37,10 @@
 </details>
 
 <details>
-<summary><b>2. WordPress Developer</b></summary>
+<summary><b>2. WordPress & Web Developer</b></summary>
 
 - End-to-end WordPress website design & builds with Elementor
-- Custom WordPress plugins, responsive hospital & business portals, and site migrations
+- Custom WordPress plugins, responsive hospital, education & corporate portals, and site migrations
 
 </details>
 
