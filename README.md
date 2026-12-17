@@ -25,6 +25,7 @@
 | **[Oxford Lab Fine Chem LLP](https://www.oxfordlabfinechem.com/)** | Laboratory Chemicals Manufacturer | **Web Developer** — Corporate product & brand website *(development only)* | Web Development |
 | **[Naughty Wear](https://naughtywear.in/)** | Apparel & Garments E-commerce | **E-commerce Developer** — Online storefront design & setup *(development only)* | Shopify |
 | **[The Literature Today Honours](https://theliteraturetodayhonours.com/)** | Literary Awards & Honours Portal | **WordPress Developer** — Full website design & build *(development only)* | WordPress, Elementor |
+| **[UpVik](https://upvik.com/)** | Digital Agency & Web Platform | **WordPress Developer** — Agency platform & custom plugin build *(development only)* | WordPress, Custom Plugin |
 
 ---
 
