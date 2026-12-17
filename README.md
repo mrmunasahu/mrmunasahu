@@ -2,26 +2,28 @@
 
 # Hi, I'm Muna Sahu
 
-**Data Analyst & Data Scientist · WordPress & Web Developer · Office & Operations Executive**
+**Data Analyst & Data Scientist · WordPress & E-commerce Web Developer · Office & Operations Executive**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows_Automation-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 </div>
 
 ---
 
-### WordPress & Web Development Showcase
+### WordPress & E-commerce Web Development Showcase
 
 | Live Website | Industry / Domain | Role & Scope | Tech Stack |
 | :--- | :--- | :--- | :--- |
 | **[Shree Bajrangdas Bapa Arogyadham](https://www.sbbad.com/)** | Multi-speciality Hospital (Bhavnagar) | **WordPress Developer** — Full website design & build *(development only)* | WordPress, Elementor |
 | **[Cosmolingua](https://www.cosmolingua.in/)** | Foreign Language Institute (India) | **WordPress Developer** — Full website design & build *(development only)* | WordPress, Elementor |
 | **[Oxford Lab Fine Chem LLP](https://www.oxfordlabfinechem.com/)** | Laboratory Chemicals Manufacturer | **Web Developer** — Corporate product & brand website *(development only)* | Web Development |
+| **[Naughty Wear](https://naughtywear.in/)** | Apparel & Garments E-commerce | **E-commerce Developer** — Online storefront design & setup *(development only)* | Shopify |
 
 ---
 
@@ -37,9 +39,9 @@
 </details>
 
 <details>
-<summary><b>2. WordPress & Web Developer</b></summary>
+<summary><b>2. WordPress & E-commerce Web Developer</b></summary>
 
-- End-to-end WordPress website design & builds with Elementor
+- End-to-end WordPress (Elementor) and Shopify e-commerce storefront builds
 - Custom WordPress plugins, responsive hospital, education & corporate portals, and site migrations
 
 </details>
