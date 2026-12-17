@@ -29,6 +29,7 @@
 | **[King Leo Tattooz](https://kingleotattooz.com/)** | Tattoo Studio & Art Portfolio | **Web Developer** — Studio portfolio & booking site *(development only)* | Web Development |
 | **[Newlytex](https://newlytex.in/)** | Textile & Apparel Brand | **WordPress Developer** — Corporate textile & brand website *(development only)* | WordPress, WooCommerce, Elementor |
 | **[ZSynergize](https://zsynergize.com/)** | Business & Consulting Services | **WordPress Developer** — Corporate consulting & web platform *(development only)* | WordPress, Elementor |
+| **[GI Music Exams](https://gimusicexams.in/)** | Music Education & Examinations | **WordPress Developer** — Music exams & education portal *(development only)* | WordPress, Elementor |
 
 ---
 
