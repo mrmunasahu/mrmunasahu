@@ -26,6 +26,7 @@
 | **[Naughty Wear](https://naughtywear.in/)** | Apparel & Garments E-commerce | **E-commerce Developer** — Online storefront design & setup *(development only)* | Shopify |
 | **[The Literature Today Honours](https://theliteraturetodayhonours.com/)** | Literary Awards & Honours Portal | **WordPress Developer** — Full website design & build *(development only)* | WordPress, Elementor |
 | **[UpVik](https://upvik.com/)** | Digital Agency & Web Platform | **WordPress Developer** — Agency platform & custom plugin build *(development only)* | WordPress, Custom Plugin |
+| **[King Leo Tattooz](https://kingleotattooz.com/)** | Tattoo Studio & Art Portfolio | **Web Developer** — Studio portfolio & booking site *(development only)* | Web Development |
 
 ---
 
