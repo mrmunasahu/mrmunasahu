@@ -27,6 +27,7 @@
 | **[The Literature Today Honours](https://theliteraturetodayhonours.com/)** | Literary Awards & Honours Portal | **WordPress Developer** — Full website design & build *(development only)* | WordPress, Elementor |
 | **[UpVik](https://upvik.com/)** | Digital Agency & Web Platform | **WordPress Developer** — Agency platform & custom plugin build *(development only)* | WordPress, Custom Plugin |
 | **[King Leo Tattooz](https://kingleotattooz.com/)** | Tattoo Studio & Art Portfolio | **Web Developer** — Studio portfolio & booking site *(development only)* | Web Development |
+| **[Newlytex](https://newlytex.in/)** | Textile & Apparel Brand | **WordPress Developer** — Corporate textile & brand website *(development only)* | WordPress, WooCommerce, Elementor |
 
 ---
 
