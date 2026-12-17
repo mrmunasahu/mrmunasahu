@@ -28,6 +28,7 @@
 | **[UpVik](https://upvik.com/)** | Digital Agency & Web Platform | **WordPress Developer** — Agency platform & custom plugin build *(development only)* | WordPress, Custom Plugin |
 | **[King Leo Tattooz](https://kingleotattooz.com/)** | Tattoo Studio & Art Portfolio | **Web Developer** — Studio portfolio & booking site *(development only)* | Web Development |
 | **[Newlytex](https://newlytex.in/)** | Textile & Apparel Brand | **WordPress Developer** — Corporate textile & brand website *(development only)* | WordPress, WooCommerce, Elementor |
+| **[ZSynergize](https://zsynergize.com/)** | Business & Consulting Services | **WordPress Developer** — Corporate consulting & web platform *(development only)* | WordPress, Elementor |
 
 ---
 
