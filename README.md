@@ -20,7 +20,6 @@
 
 | Live Website | Industry / Domain | Role & Scope | Tech Stack |
 | :--- | :--- | :--- | :--- |
-| **[SiddhiVoiceFlow](https://github.com/mrmunasahu/SiddhiVoiceFlow)** | Voice AI & Desktop Utility | Windows-native voice dictation, multilingual translation (Whisper / Groq / Gemini), Silero VAD & Neural TTS |
 | **[Shree Bajrangdas Bapa Arogyadham](https://www.sbbad.com/)** | Multi-speciality Hospital (Bhavnagar) | **WordPress Developer** — Full website design & build *(development only)* | WordPress, Elementor |
 | **[Cosmolingua](https://www.cosmolingua.in/)** | Foreign Language Institute (India) | **WordPress Developer** — Full website design & build *(development only)* | WordPress, Elementor |
 | **[Oxford Lab Fine Chem LLP](https://www.oxfordlabfinechem.com/)** | Laboratory Chemicals Manufacturer | **Web Developer** — Corporate product & brand website *(development only)* | Web Development |
@@ -67,6 +66,7 @@
 
 | Project | Category | Highlights |
 | :--- | :--- | :--- |
+| **[SiddhiVoiceFlow](https://github.com/mrmunasahu/SiddhiVoiceFlow)** | Voice AI & Desktop Utility | Windows-native voice dictation, multilingual translation (Whisper / Groq / Gemini), Silero VAD & Neural TTS |
 | **[win11-touchpad-edge-controls](https://github.com/mrmunasahu/win11-touchpad-edge-controls)** | Windows Automation | Precision Touchpad 4-edge controls (Volume, Brightness Fluent OSD, App & Browser Tab switching) |
 | **[Lead-Score-Case-Study](https://github.com/mrmunasahu/Lead-Score-Case-Study)** | Machine Learning | Logistic Regression lead-scoring model for X Education (`Leads.csv`, RFE, ROC/AUC) |
 | **[The-Bike-sharing-Case-study](https://github.com/mrmunasahu/The-Bike-sharing-Case-study)** | Regression / EDA | Multiple Linear Regression forecasting BoomBikes daily rental demand + 6-slide PPTX deck |
