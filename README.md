@@ -20,6 +20,7 @@
 
 | Live Website | Industry / Domain | Role & Scope | Tech Stack |
 | :--- | :--- | :--- | :--- |
+| **[SiddhiVoiceFlow](https://github.com/mrmunasahu/SiddhiVoiceFlow)** | Voice AI & Desktop Utility | Windows-native voice dictation, multilingual translation (Whisper / Groq / Gemini), Silero VAD & Neural TTS |
 | **[Shree Bajrangdas Bapa Arogyadham](https://www.sbbad.com/)** | Multi-speciality Hospital (Bhavnagar) | **WordPress Developer** — Full website design & build *(development only)* | WordPress, Elementor |
 | **[Cosmolingua](https://www.cosmolingua.in/)** | Foreign Language Institute (India) | **WordPress Developer** — Full website design & build *(development only)* | WordPress, Elementor |
 | **[Oxford Lab Fine Chem LLP](https://www.oxfordlabfinechem.com/)** | Laboratory Chemicals Manufacturer | **Web Developer** — Corporate product & brand website *(development only)* | Web Development |
